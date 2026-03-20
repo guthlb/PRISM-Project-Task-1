@@ -3,7 +3,7 @@
 ## 1. Project Overview
 This is an interactive web app that allows you to use your own webcam to make music. It captures live video, detects movement and converts the visuals into sound.
 
-This project doesnt solve a tradional real-world problem but i still think it is pretty useful as it is designed for creative and interactive pruposes. i picked it because of my personal interest in whimsical sites as they inspire me to not give up on the small artistic aspects of life, and find the intersection of art and tech especially fascinating. It demonstrats how human movement can be converted into music, which is useful for:
+This project doesnt exactly solve a tradional real-world problem but i still think it is pretty useful as it is designed for creative and interactive pruposes. i picked it because of my personal interest in whimsical sites as they inspire me to not give up on the small artistic aspects of life, and find the intersection of art and tech especially fascinating. It demonstrats how human movement can be converted into music, which is useful for:
 - learning real-time systems (audio to visual)
 - interactive installation art
 - creative coding experiments that explore a more cozy side of tech
